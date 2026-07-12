@@ -1,1 +1,18 @@
 Nuevo Documento de texto.txt
+
+# Entorno virtual
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Variables de entorno
+.env
+
+# Datos y exportaciones
+*.csv
+data_splits/
